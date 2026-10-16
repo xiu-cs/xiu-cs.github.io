@@ -139,3 +139,122 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
+
+.student-projects {
+  margin: 0 2.5% 8px;
+  padding: 18px 22px;
+  background-color: #f2f7fc;
+  border-left: 4px solid #1772d0;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.student-projects h2 {
+  margin: 0 0 10px;
+  color: #175586;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.student-projects p {
+  margin: 0 0 8px;
+  line-height: 1.6;
+}
+
+.student-projects p:last-child {
+  margin-bottom: 0;
+}
+
+.student-projects a {
+  color: #175586;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.past-collaborations h2 {
+  margin: 0 0 10px;
+  color: #5f6b76;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.past-collaborations p {
+  margin: 0;
+  color: #5f6b76;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.past-collaborations a {
+  color: #1772d0;
+  font-size: inherit;
+}
+
+.affiliation-logos {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.affiliation-logos a {
+  display: inline-flex;
+  max-width: 100%;
+}
+
+.affiliation-logos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.affiliation-logos .lab-logo {
+  width: 120px;
+}
+
+.affiliation-logos .epfl-logo {
+  width: 80px;
+}
+
+#lab-life {
+  margin-bottom: 16px;
+  scroll-margin-top: 20px;
+}
+
+.lab-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.lab-gallery a {
+  display: block;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+  background-color: #f7f8fa;
+  overflow: hidden;
+}
+
+.lab-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .lab-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lab-gallery a {
+    aspect-ratio: auto;
+  }
+
+  .lab-gallery img {
+    aspect-ratio: auto;
+  }
+}
